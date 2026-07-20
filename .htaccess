@@ -1,0 +1,11 @@
+# السماح التام بالوصول لملف chat.php وقبول طلبات POST
+<Files "chat.php">
+    Order Allow,Deny
+    Allow from all
+</Files>
+
+# حماية ملف الإعدادات الحساسة config.php من المتصفح مباشرة
+<Files "config.php">
+    Order Allow,Deny
+    Deny from all
+</Files>
