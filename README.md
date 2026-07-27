@@ -1,5 +1,5 @@
 
-# Voice Assistant Chatbot (Gemini AI)
+# Voice Assistant Chatbot 
 
 A responsive, Arabic-supported voice chatbot web application powered by **Google Gemini API**. It enables users to interact naturally using real-time speech recognition (Speech-to-Text) and audio responses (Text-to-Speech), backed by a secure PHP backend.
 
